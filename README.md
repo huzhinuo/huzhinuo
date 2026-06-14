@@ -7,7 +7,7 @@
 ## 🛠 技术栈 (Tech Stack)
 
 ### Backend & Architecture
-- **核心语言**: Java , Python
+- **核心语言**: Java ,C/C++, Python
 - **开发框架**: Spring Boot, Mybatis/Mybatis-plus,FastAPI
 - **数据存储**: MySQL (专注于索引优化、多表关联设计), Redis (缓存架构)
 - **运维部署**: Docker 容器化部署
