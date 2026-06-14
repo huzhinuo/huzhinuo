@@ -1,35 +1,22 @@
 # Hi 👋, I'm Hu Zhinuo (Jello)
 
-一个专注后端架构与工程落地的软件工程专业本科生。喜欢逻辑清晰的设计，注重代码质量与系统鲁棒性，目前正在深入探索高并发系统架构与 AI Agent 的工程化落地。
+软件工程专业本科生，主要学习方向是 Java 后端，AI Agent 。  
+目前主要使用 `Spring Boot`、`MyBatis-Plus`、`MySQL` 进行项目开发与练习，也关注数据库设计、接口开发和工程化思维。  
+同时对 AI 辅助开发、大模型应用和 Agent 相关方向保持持续关注与学习。
 
 ---
 
-## 🛠 技术栈 (Tech Stack)
-
-### Backend & Architecture
-- **核心语言**: Java ,C/C++, Python
-- **开发框架**: Spring Boot, Mybatis/Mybatis-plus,FastAPI
-- **数据存储**: MySQL (专注于索引优化、多表关联设计), Redis (缓存架构)
-- **运维部署**: Docker 容器化部署
-
-### Algorithms & Tools
-- **算法功底**: 扎实的数据结构与算法基础，具备良好的复杂 bug 排查与韧性
-- **AI 提效**: 熟练使用 AI 工具链（如 Claude, Cursor 等）辅助架构设计、代码重构与快速 Debug
+## 🛠 技术栈 / Tech Stack
+- **编程语言 / Language**: Java, C/C++, Python
+- **后端框架 / Framework**: Spring Boot, MyBatis / MyBatis-Plus
+- **数据库 / Database**: MySQL
+- **前端基础 / Frontend Basics**: HTML, CSS, JavaScript, Vue
+- **开发工具 / Tools**: Git, Maven, Claude Code, Trae, Cursor
 
 ---
 
-
-## 📂 核心项目演练 (Key Projects)
-
-> 💡 *更多完整的后端/数据库项目源码正在整理并逐步开源中...*
-
-### 🏫 校园/团队管理系统后端架构
-- **技术栈**: Spring Boot + MySQL + Redis
-- **核心贡献**: 负责整体数据库 E-R 图设计与逻辑结构优化；引入 Redis 缓存层有效降低核心接口响应时延；处理过多表关联下的性能瓶颈与数据一致性问题。
-
----
-
-## 📬 联系方式 (Contact)
-
-- **Email**: jellohu0801@gmail.com
-- **GitHub**: https://github.com/huzhinuo
+## 📈 当前关注 / Current Focus
+- Java 后端开发 / Java Backend Development
+- 数据库设计与 SQL 能力提升 / Database Design & SQL
+- AI 工具辅助开发与问题定位 / AI-assisted Development & Debugging
+- 大模型应用、Prompt Engineering 与 AI Agent 相关方向学习 / LLM Applications, Prompt Engineering & AI Agent
